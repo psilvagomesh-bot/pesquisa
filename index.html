@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Pesquisa</title>
+</head>
+
+<body>
+
+    <div class="titulo-principal">
+        <h1>CONCEITO DE UPLOAD PARA SERVIDOR, DEPLOY E PROTOCOLOS DE TRANSFERÊNCIA (HTTP/HTTPS e introdução ao FTP)</h1>
+    </div>
+
+    <div class="servidor">
+
+        <h2>O que é um servidor?</h2>
+
+        <p><strong>Servidor:</strong> Basicamente um sistema ou computador criado para processar
+            solicitações e <br> fornecer dados, arquivos, serviços ou programas para outros
+            computadores através de uma rede.
+        </p>
+    </div>
+
+    <div class="topo">
+
+        <h3>Onde eles existem?</h3>
+
+        <div class="fisico">
+            <p><strong>Físicos:</strong> Computadores que ficam ligados 24 horas por dia, geralmente armazenados em
+                salas especiais ou em grandes Datas Centers. </p>
+        </div>
+
+        <div class="nuvem">
+            <p><strong>Na Nuvem (Cloud):</strong> Servidores virtuias criados na internet.
+                Empresas alugam pedaços de computadores superpotentes de grandes provedores,
+                como a AWS ou o Google Cloud. </p>
+        </div>
+
+    </div>
+
+    <div class="tipos">
+        <h3>Principais Tipos</h3>
+
+        <div class="card">
+            <p><strong>Servidores Web:</strong> Armazenam e entregam sites e lojas virtuais para o seu navegador.</p>
+        </div>
+
+        <div class="card">
+            <p><strong>Servidores de Arquivos:</strong> Guardam documentos centralizados para que várias pessoas
+                de uma equipe possam acessar e editar juntas.</p>
+        </div>
+
+        <div class="card">
+            <p> <strong>Servidores de Banco de Dados:</strong> Guardam informações complexas (como senhas, cadastros,
+                histórico de compras)
+                de forma ultra segura e organizada.</p>
+        </div>
+
+        <div class="card">
+            <p><strong>Servidores de E-mail:</strong> Gerenciam o envio e o recebimento de todas as suas mensagens.</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="texto">
+
+        <h2>Upload para Servidor:</h2>
+
+        <p> Upload para servidor é o processo de transferir dados — como fotos, vídeos, documentos ou arquivos — de um
+            dispositivo local <br>
+            (computador, celular ou tablet) para um computador remoto, conhecido como servidor, através da internet.
+            É o oposto do download, <br> agindo como o envio de informações do seu aparelho para a nuvem.</p>
+
+    </div>
+
+    <h3>Como funciona o upload?</h3>
+
+    <div class="tipo-texto">
+
+        <p>
+            <strong>Seleção:</strong> Você escolhe o arquivo a ser enviado.<br>
+            <strong>Conexão:</strong> Seu dispositivo conecta-se a um servidor (rede social, e-mail, nuvem).<br>
+            <strong>Transferência:</strong> O arquivo é dividido em pacotes de dados e enviado ao servidor.
+        </p>
+
+    </div>
+
+    <hr>
+
+    <h2>Deploy:</h2>
+
+    <div class="texto">
+        <p>
+            É o processo de pegar um software, site ou aplicativo que foi finalizado e publicá-lo em um servidor, <br>
+            deixando-o pronto para ser acessado e utilizado pelos usuários finais.
+        </p>
+    </div>
+
+    <div class="etapa-texto">
+        <h3>As etapas do Deploy:</h3>
+        <p>
+            <strong> Planejamento: </strong> preparação do código e checagem de requisitos. <br>
+            <strong> Testes: </strong> verificação se a aplicação não contém erros ou falhas. <br>
+            <strong> Publicação (Deploy Ativo): </strong> o envio do código para o servidor. <br>
+            <strong>Monitoramento:</strong> acompanhamento da estabilidade do sistema no ar.
+        </p>
+    </div>
+
+    <div class="tipo-texto">
+
+        <h3>Tipos mais comuns:</h3>
+        <p>
+            <strong>Manual:</strong> quando o desenvolvedor transfere os arquivos e inicia a aplicação por conta
+            própria, <br> usando ferramentas de transferência ou comandos diretos no servidor. <br>
+            <strong>Atomático:</strong> quando o sistema transfere e atualiza o software automaticamente sempre que <br>
+            uma nova versão do código é aprovada e salva em um repositório (como o GitHub), agilizando entregas
+            constantes.
+
+        </p>
+    </div>
+
+    <hr>
+
+    <div class="protocolos">
+
+        <h2> Protocolos HTTP e HTTPS</h2>
+
+        <p>
+            HTTP e HTTPS são os protocolos responsáveis pela transferência de dados entre o seu navegador e os sites que
+            você visita. <br> A principal diferença entre eles é a segurança: o HTTPS é a versão segura do HTTP,
+            utilizando criptografia para proteger suas informações.
+        </p>
+
+        <div class="http">
+            <h3>O que é HTTP?</h3>
+            <p>O termo significa Protocolo de Transferência de Hipertexto. É a base da comunicação na internet e permite
+                que você carregue textos, imagens e vídeos em uma página web. <br> No entanto, ele transmite os dados em
+                texto puro. Se alguém interceptar a conexão, poderá ler e roubar informações confidenciais (como senhas
+                e números de cartão). </p>
+        </div>
+
+        <div class="https">
+            <h3>O que é HTTPS?</h3>
+            <p>O termo significa Protocolo de Transferência de Hipertexto Seguro. Ele adiciona uma camada de segurança
+                (usando protocolos como SSL/TLS) ao HTTP. <br> Isso significa que todos os dados enviados entre você e o
+                site são criptografados.Se forem interceptados no meio do caminho, ficarão ilegíveis e protegidos contra
+                roubos.</p>
+        </div>
+
+        <h3>Diferença entre HTTP e HTTPS:</h3>
+
+        <p>A principal diferença entre eles está na segurança. O HTTP transmite dados em texto puro, permitindo que
+            sejam interceptados. <br>
+            O HTTPS é a versão segura: ele adiciona uma camada de criptografia (SSL/TLS), embaralhando as informações
+            para que fiquem ilegíveis a terceiros.</p>
+
+    </div>
+
+    <hr>
+
+    <div class="ftp">
+
+        <div class="ftp-texto">
+
+            <h2>Protcolo FTP</h2>
+
+            <p>
+                FTP é a sigla para File Transfer Protocol (Protocolo de Transferência de Arquivos).
+                <br> Na informática, é um protocolo padrão de rede usado para transferir arquivos entre um computador e
+                um servidor,
+                <br> essencial para quem gerencia sites ou precisa mover grandes volumes de dados.
+            </p>
+
+        </div>
+
+        <div class="ftp-aspectos">
+            <h3>Apectos do Protocolo FTP:</h3>
+
+            <p>
+                <strong>Funcionamento:</strong> Opera no modelo cliente-servidor. Você usa o "cliente" (seu computador)
+                para enviar comandos <br> e solicitar ou enviar dados a um "servidor" (a máquina remota),
+                utilizando credenciais de acesso (usuário e senha). <br>
+
+                <strong>Transferencias de dados:</strong> A conexão utiliza duas portas de comunicação: uma porta para
+                coordenar <br>
+                e enviar os comandos (porta 21) e outra para realmente transferir o arquivo (porta 20). <br>
+
+                <strong>Segurança:</strong> O FTP tradicional não criptografa os dados. Por isso, hoje em dia, é muito
+                mais recomendado utilizar o SFTP (SSH File Transfer Protocol) ou o FTPS, <br> que são versões seguras e
+                criptografadas para proteger suas informações de interceptações na internet.
+
+            </p>
+        </div>
+
+
+    </div>
+
+
+
+</body>
+
+</html>
